@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How Weather Affects Flight Operations</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <!-- video bg -->
+        <video class="bg-video" autoplay muted loop playsinline>
+            <source src="header.mp4" type="video/mp4">
+            Browser kamu tidak mendukung video background.
+        </video>
+
+        <!-- logo (kiri) -->
+        <img src="logo.png" alt="Logo" class="logo">
+
+        <!-- JUDUL -->
+        <h1>How Weather Affects Flight Operations</h1>
+
+        <!-- NAV -->
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#weather-hazards">Weather Hazards</a></li>
+                <li><a href="#impact">Impact</a></li>
+                <li><a href="#video">Learning Videos</a></li>
+                <li><a href="#contact">Source</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- main content -->
+    <main>
+        <!-- about -->
+        <section id="about">
+            <h2>✦.── About ── .✦</h2>
+            <p>
+                Even small changes in wind, temperature, or visibility can affect takeoff, 
+                the flight phase, and landing. Pilots, air traffic controllers, and aviation 
+                meteorologists work together to monitor atmospheric conditions to ensure every 
+                flight remains safe. Through this simple website, I aim to explain several 
+                types of weather that commonly affect flight operations such as thunderstorms, 
+                heavy rain, fog, and strong winds. The goal is to provide a basic overview of 
+                how these weather phenomena can cause turbulence, reduce visibility, change 
+                aircraft performance, or even lead to delays and cancellations.
+            </p>
+        </section>
+
+        <!-- weather (bentuk card) -->
+        <section id="weather-hazards">
+            <h2>✦.── Weather Hazards in Aviation ── .✦</h2>
+            <p>Several types of weather that often affect aviation</p>
+
+            <div class="gallery-grid">
+                <a href="thunderstorms.html" class="card-link" target="_blank">
+                    <div class="weather-card">
+                        <img src="thunder.jpg" alt="Thunderstorm">
+                        <h3>Thunderstorms (Cb)</h3>
+                    </div>
+                </a>
+
+                <a href="heavy-rain.html" class="card-link" target="_blank">
+                    <div class="weather-card">
+                        <img src="heavyy.jpg" alt="Heavy Rain">
+                        <h3>Heavy Rain</h3>
+                    </div>
+                </a>
+
+                <a href="fog.html" class="card-link" target="_blank">
+                    <div class="weather-card">
+                        <img src="fog.jpg" alt="Fog">
+                        <h3>Fog</h3>
+                    </div>
+                </a>
+
+                <a href="strong-winds.html" class="card-link" target="_blank">
+                    <div class="weather-card">
+                        <img src="strong.jpg" alt="Strong Winds">
+                        <h3>Strong Winds</h3>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- bagian impact -->
+        <section id="impact">
+            <h2>✦.── Impact on Flight Operations ── .✦</h2>
+            <p>Several examples of operational impacts of weather conditions on aviation</p>
+
+            <div class="gallery-grid">
+                <article class="weather-card">
+                    <h3>Flight Delays & Cancellations</h3>
+                    <p>
+                        Bad weather like thunderstorms, thick fog, or heavy rain can easily disrupt the flight schedule, 
+                        especially at busy airports. When visibility drops or crosswinds exceed the aircraft’s limits, 
+                        the runway is considered unsafe for take-off and landing. In that situation, air traffic control 
+                        has to slow down the arrival and departure rate, atau bahkan menutup runway sementara. As a result, 
+                        flights have to enter holding patterns, be diverted to alternate airports, or wait on the ground, 
+                        which shows up to passengers as delays, missed connections, and sometimes full cancellations when 
+                        the weather is not expected to improve soon.
+                    </p>
+                </article>
+
+                <article class="weather-card">
+                    <h3>Visibility & Instrument Approaches</h3>
+                    <p>
+                        In normal conditions, pilots use both outside visual cues and instruments to align the aircraft with 
+                        the runway. When fog, low clouds, or heavy precipitation reduce visibility below a certain minimum, 
+                        they can no longer rely on their eyes and must switch to instrument approaches, such as ILS 
+                        (Instrument Landing System). These procedures allow the aircraft to follow radio beams or 
+                        satellite-based guidance down to a safe height above the runway. However, each airport and aircraft 
+                        type has its own visibility limits; if the reported visibility is still below those minima, the approach 
+                        is not allowed and the pilot must go around or divert to another airport with better conditions or more 
+                        advanced landing aids.
+                    </p>
+                </article>
+
+                <article class="weather-card">
+                    <h3>Turbulence & Passenger Comfort</h3>
+                    <p>
+                        Turbulence is basically irregular air motion that makes the aircraft shake, and it is very common around 
+                        cumulonimbus clouds, frontal zones, and jet streams. From an engineering point of view, modern aircraft 
+                        are designed to withstand strong turbulence loads, so structural damage is rare, but the experience can 
+                        be very uncomfortable and sometimes dangerous for passengers who are not seated or wearing seatbelts. 
+                        That’s why the seatbelt sign is turned on well before entering a turbulent area. Cabin crew may have to 
+                        stop service, secure the galley, and stay seated, which reduces comfort but is necessary to avoid injuries. 
+                        For pilots, the main task is to slow the aircraft to a turbulence penetration speed and, if possible, adjust 
+                        altitude or route to find smoother air.
+                    </p>
+                </article>
+
+                <article class="weather-card">
+                    <h3>Aircraft Performance & Icing</h3>
+                    <p>
+                        Weather also affects how well an aircraft can climb, cruise, and land. Strong headwinds can increase fuel 
+                        consumption and extend flight time, while tailwinds can shorten it. A more critical problem is airframe and 
+                        engine icing, which occurs when supercooled water droplets freeze on the wings, tail, or in the engine in 
+                        certain clouds and temperature ranges. Ice changes the shape of the wing, increases weight and drag, and 
+                        reduces lift, so the aircraft needs more thrust and runway length to take off or land safely. Because of that, 
+                        pilots use anti-icing and de-icing systems, and performance calculations are adjusted for contaminated runways 
+                        or icing conditions; if the safety margins are not enough, the take-off may be delayed until the aircraft and 
+                        runway are properly treated or the weather improves.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- bagian video -->
+        <section id="video">
+            <h2>✦.── Learning Videos ── .✦</h2>
+            <p>Learning videos related to weather and flight operations</p>
+
+            <div class="gallery-grid video-grid">
+                <div class="weather-card video-card">
+                    <h3>Thunderstorms</h3>
+                    <div class="video-wrapper">
+                        <iframe
+                            src="https://www.youtube.com/embed/RKzu-0JgKaI"
+                            title="Thunderstorms & Turbulence"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+
+                <div class="weather-card video-card">
+                    <h3>Heavy Rain & Visibility</h3>
+                    <div class="video-wrapper">
+                        <iframe
+                            src="https://www.youtube.com/embed/9PorNyp7P5Y"
+                            title="Heavy Rain & Visibility"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+
+                <div class="weather-card video-card">
+                    <h3>Fog & Low Ceiling</h3>
+                    <div class="video-wrapper">
+                        <iframe
+                            src="https://www.youtube.com/embed/_JqvZv6QGM0"
+                            title="Fog & Low Ceiling"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+
+                <div class="weather-card video-card">
+                    <h3>Strong Winds & Crosswind</h3>
+                    <div class="video-wrapper">
+                        <iframe
+                            src="https://www.youtube.com/embed/mEbKfDmYOgY"
+                            title="Strong Winds & Crosswind"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- sumber -->
+        <section id="contact">
+            <h2>✦.── Source ── .✦</h2>
+            <p>
+                This website was created as part of a coursework project. 
+                Some general references that can be explored further include:
+            </p>
+            <ul>
+                <li>BMKG – Aviation weather information and national meteorological data</li>
+                <li>ICAO & FAA – Official documents on aviation weather, flight operations, and safety procedures</li>
+                <li>Pilot Institute – “Can Planes Fly in Rain?” – Explanation of how rain, wind, and other weather factors affect flight operations</li>
+                <li>Airline training materials and flight manuals that discuss operational limits in adverse weather</li>
+                <li>Skybrary Aviation Safety – Articles on weather hazards such as turbulence, wind shear, icing, and low visibility</li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- footer -->
+    <footer>
+        <p>&copy; 2025 - Tugas Praktikum - Laurent Zefanya / 12823033</p>
+    </footer>
+</body>
+</html>
+
+
+
